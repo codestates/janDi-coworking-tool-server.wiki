@@ -1,13 +1,14 @@
-[홈](https://github.com/codestates/JanDi-coworking-tool-server/wiki/%ED%99%88)
+[홈](https://github.com/codestates/JanDi-coworking-tool-server/wiki/Home)
 
 팀
--  [Worklog](https://github.com/codestates/JanDi-coworking-tool-server/wiki/%ED%8C%80)
+-  [Worklog](https://github.com/codestates/JanDi-coworking-tool-server/wiki/Worklog)
 -  [Team Rule](https://github.com/codestates/JanDi-coworking-tool-server/wiki/Team-Rule)
 
 기획
+-  [Requirements](https://github.com/codestates/janDi-coworking-tool-server/wiki/Requirements)
 -  DB schema
--  Wireframe
+-  [Wireframe](https://github.com/codestates/janDi-coworking-tool-server/wiki/Wireframe)
 -  Component
 -  API
 -  FlowChart
--  UI Design
+-  [UI Design](https://github.com/codestates/janDi-coworking-tool-server/wiki/UI-Design)
