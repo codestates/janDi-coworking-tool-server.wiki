@@ -8,7 +8,7 @@
 -  [Requirements](https://github.com/codestates/janDi-coworking-tool-server/wiki/Requirements)
 -  DB schema
 -  [Wireframe](https://github.com/codestates/janDi-coworking-tool-server/wiki/Wireframe)
--  Component
+-  [Component](https://github.com/codestates/janDi-coworking-tool-server/wiki/Component)
 -  API
 -  FlowChart
 -  [UI Design](https://github.com/codestates/janDi-coworking-tool-server/wiki/UI-Design)
