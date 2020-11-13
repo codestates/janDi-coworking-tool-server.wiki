@@ -6,7 +6,7 @@
 
 기획
 -  [Requirements](https://github.com/codestates/janDi-coworking-tool-server/wiki/Requirements)
--  DB schema
+-  [DB schema](https://github.com/codestates/janDi-coworking-tool-server/wiki/DB-schema)
 -  [Wireframe](https://github.com/codestates/janDi-coworking-tool-server/wiki/Wireframe)
 -  [Component](https://github.com/codestates/janDi-coworking-tool-server/wiki/Component)
 -  API
