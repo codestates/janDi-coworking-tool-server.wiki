@@ -9,6 +9,6 @@
 -  [DB schema](https://github.com/codestates/janDi-coworking-tool-server/wiki/DB-schema)
 -  [Wireframe](https://github.com/codestates/janDi-coworking-tool-server/wiki/Wireframe)
 -  [Component](https://github.com/codestates/janDi-coworking-tool-server/wiki/Component)
--  API
+-  [API](https://github.com/codestates/janDi-coworking-tool-server/wiki/API)
 -  [FlowChart](https://github.com/codestates/janDi-coworking-tool-server/wiki/FlowChart)
 -  [UI Design](https://github.com/codestates/janDi-coworking-tool-server/wiki/UI-Design)
