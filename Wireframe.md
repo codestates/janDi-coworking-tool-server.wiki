@@ -13,7 +13,7 @@
 
 - Main page
 
-![메인페이지](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/ab430536-b269-4797-a9d1-435c5edb1981/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20201110%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20201110T123245Z&X-Amz-Expires=86400&X-Amz-Signature=1b747f1fade61c30f86e815813f86c15abde825cec8be0739016f7807e9556f9&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+![메인페이지](https://postfiles.pstatic.net/MjAyMDExMTVfOTAg/MDAxNjA1NDA4NjIyNDM5.bEcgFT35m_KooP4Pv9IP53bshJRZ2hcCW2Qo3O4kYBgg.Ogoaf4Pou91pIjTWxmME1Y9BN2INOgedsAuA3gHeKWEg.PNG.rosic2012/SE-707a4c7f-e301-4ad0-984a-fb8e62319c14.png?type=w966)
 
 
 - Project page
