@@ -20,7 +20,7 @@
 
 - Project page
 
-![개별 프로젝트 페이지](https://files.slack.com/files-pri/TR5603XSB-F01F5HU0941/group_5.png)
+![개별 프로젝트 페이지](https://postfiles.pstatic.net/MjAyMDExMTZfMjUz/MDAxNjA1NDkxNzY5NjUw.5QbpzOcbA75SSj0W1eu-bFsXPsZiBXdwdaJPIgTxROsg.GjLDsyqnLJMnnlwO0QIoPbaJNN9WNo9xaeuTprKTIpcg.PNG.rosic2012/Group_5.png?type=w966)
  
 
 - My Page
