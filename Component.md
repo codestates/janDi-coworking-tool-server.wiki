@@ -20,7 +20,7 @@
 
 - Project page
 
-![개별 프로젝트 페이지](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/8601df03-72c6-46cb-8361-4eb3bd02f981/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20201110%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20201110T115648Z&X-Amz-Expires=86400&X-Amz-Signature=48500734f105bb0328aa7710408d0fcaca385d59447c7283d3ef3a4bd5833842&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+![개별 프로젝트 페이지](https://files.slack.com/files-pri/TR5603XSB-F01F5HU0941/group_5.png)
  
 
 - My Page
