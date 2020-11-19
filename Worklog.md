@@ -41,6 +41,30 @@
 
 
 
--  이광섭
+<details>
+<summary>이광섭</summary>
+<div markdown="1">       
 
--  임민주
+
+</div>
+</details>
+
+
+<details>
+<summary>임민주</summary>
+<div markdown="1">       
+
+* [![](http://img.shields.io/badge/github-IMMINJU-black?logo=github&style=for-the-badge)](https://github.com/IMMINJU)
+* Position: Back-End
+* Stack: NODE js, EXPRESS, MYSql, Sequelize
+* Contributions
+  * 프로젝트 전체적인 흐름 및 태스크 관리
+  * Data Base SCHEMA 디자인 (DBdiagram)
+  * MYSql-Sequelize-CLI 구성
+  * API 디자인 (GITBOOK)
+  * Data Base SCHEMA 작성
+  * 마이페이지 기능 구현
+  * 메인페이지 기능 구현
+  * 프로젝트페이지 기능 구현
+</div>
+</details>
