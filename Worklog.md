@@ -19,7 +19,27 @@
 </div>
 </details>
 
--  오지영
+
+<details>
+<summary>오지영</summary>
+<div markdown="1">       
+
+* [![](http://img.shields.io/badge/github-ELIN--OH-yellow?style=for-the-badge&logo=appveyor)](https://github.com/elin-oh?tab=repositories)
+* Position: Front-End
+* Stack: React, Redux(+Redux-persist), CSS Module
+* Contributions
+  * UI 디자인 (Adobe XD)
+    * 메인/회원가입/마이페이지/팝업/메뉴
+  * 전체 페이지 CSS Module 세팅(scss) 및 화면 레이아웃 구현
+  * REACT Component 구성
+    * 메인/프로젝트개별화면/회원가입/마이페이지/팝업/메뉴
+  * API 요청 및 Redux 데이터 처리
+    * 메인/프로젝트개별화면/회원가입/마이페이지/팝업/메뉴
+ 
+</div>
+</details>
+
+
 
 -  이광섭
 
