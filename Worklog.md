@@ -4,7 +4,7 @@
 <summary>김건</summary>
 <div markdown="1">       
 
-* ![](https://img.shields.io/badge/GitHub-KIMGEON88-blue?style=for-the-badge&logo=github) 
+* [![](https://img.shields.io/badge/GitHub-KIMGEON88-blue?style=for-the-badge&logo=github)](https://github.com/KIMGEON88?tab=repositories)
 * Position: Back-End
 * Stack: NODE js, EXPRESS, MYSql, Sequelize
 * Contributions
