@@ -12,4 +12,3 @@
 -  [Component](https://github.com/codestates/janDi-coworking-tool-server/wiki/Component)
 -  [API](https://github.com/codestates/janDi-coworking-tool-server/wiki/API)
 -  [FlowChart](https://github.com/codestates/janDi-coworking-tool-server/wiki/FlowChart)
--  [Final App View](https://github.com/codestates/janDi-coworking-tool-server/wiki/Final-App-View)
